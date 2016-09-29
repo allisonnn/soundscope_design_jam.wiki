@@ -5,3 +5,4 @@ Sony PlayStation 3 Eye | [Amazon](https://www.amazon.ca/Sony-Electronic-99028-Pl
 Infrared Sensor | - | - | (PIR Sensor)[https://www.youtube.com/watch?v=6Fdrr_1guok], [Tutorial](https://www.youtube.com/watch?v=j7ymvQY8zPE)
 
 * 灯光是否会影响红外识别
+* 12个红外传感器？

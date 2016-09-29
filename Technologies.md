@@ -6,3 +6,4 @@ Infrared Sensor | - | - | (PIR Sensor)[https://www.youtube.com/watch?v=6Fdrr_1gu
 
 * 灯光是否会影响红外识别
 * 12个红外传感器？
+* kinect深度

@@ -8,3 +8,8 @@ Infrared Sensor | - | - | (PIR Sensor)[https://www.youtube.com/watch?v=6Fdrr_1gu
 * 12个红外传感器？
 * kinect深度
 * OpenCV
+
+* button/摄像机（小孩）/摄像机横过来（行不行啊）/重量传感器（钱多）
+* 最简单的是web-app控制
+* 人数，
+

@@ -13,3 +13,4 @@ Infrared Sensor | [Taobao](https://detail.tmall.com/item.htm?spm=a230r.1.14.299.
 * 最简单的是web-app控制
 * 人数，
 
+http://johan.cc/2011/09/02/rf11-kinect-tracking/
